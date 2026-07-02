@@ -1,0 +1,6 @@
+{
+  "name": "خربتشوف اسبورت",
+  "description": "موقع رياضي متكامل لعرض نتائج مباريات كرة القدم مباشرة، جدول الترتيب، تفاصيل المباريات، التشكيلات والإحصائيات باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
